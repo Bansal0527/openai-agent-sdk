@@ -1,0 +1,19 @@
+{
+  "name": "ai-agents-openai",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@openai/agents": "^0.2.1",
+    "dotenv": "^17.2.3",
+    "openai": "^6.8.1",
+    "zod": "^3.25.76"
+  }
+}
